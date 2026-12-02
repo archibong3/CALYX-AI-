@@ -1,0 +1,21 @@
+
+{
+  "name": "calyx-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CALYX AI - An intelligent AI assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "openai": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
