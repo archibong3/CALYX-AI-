@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#08090d">
+
+  <title>CALYX AI</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar" id="sidebar">
+
+      <div class="brand">
+        <div class="brand-icon">C</div>
+        <span>CALYX <b>AI</b></span>
+      </div>
+
+      <button class="new-chat" id="newChat">
+        <span>＋</span> New chat
+      </button>
+
+      <div class="sidebar-label">YOUR CHATS</div>
+
+      <div id="history" class="history"></div>
+
+      <div class="sidebar-bottom">
+        <div class="profile">
+          <div class="avatar">C</div>
+          <div>
+            <strong>CALYX AI</strong>
+            <small>Personal assistant</small>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+
+    <main class="main">
+
+      <header class="topbar">
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <div class="top-title">
+          <span>CALYX AI</span>
+          <small><i></i> AI ASSISTANT</small>
+        </div>
+
+        <button class="new-mobile" id="mobileNew">
+          ＋
+        </button>
+
+      </header>
+
+      <section class="chat-area" id="chatArea">
+
+        <div class="welcome" id="welcome">
+
+          <div class="welcome-logo">C</div>
+
+          <div class="eyebrow">
+            YOUR INTELLIGENT COMPANION
+          </div>
+
+          <h1>Think beyond.<br>
+            <span>Explore everything.</span>
+          </h1>
+
+          <p>
+            Welcome to CALYX AI. Ask questions,
+            explore ideas, learn new things and
+            bring your imagination to life.
+          </p>
+
+          <div class="suggestions">
+
+            <button class="suggestion"
+              data-prompt="Explain artificial intelligence simply.">
+              <span>✦</span>
+              Explain AI
+            </button>
+
+            <button class="suggestion"
+              data-prompt="Help me write a professional website.">
+              <span>⌘</span>
+              Build a website
+            </button>
+
+            <button class="suggestion"
+              data-prompt="Teach me JavaScript from the beginning.">
+              <span>◇</span>
+              Learn coding
+            </button>
+
+            <button class="suggestion"
+              data-prompt="Give me five creative business ideas.">
+              <span>✧</span>
+              Explore ideas
+            </button>
+
+          </div>
+
+        </div>
+
+        <div class="messages" id="messages"></div>
+
+      </section>
+
+      <footer class="composer-area">
+
+        <div class="composer">
+
+          <textarea
+            id="messageInput"
+            placeholder="Message CALYX AI..."
+            rows="1"
+          ></textarea>
+
+          <button id="sendBtn" class="send-btn">
+            ↑
+          </button>
+
+        </div>
+
+        <p class="disclaimer">
+          CALYX AI can make mistakes. Check important information.
+        </p>
+
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+  </html>
