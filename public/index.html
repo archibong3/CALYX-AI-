@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090911">
+  <meta name="description" content="CALYX AI - Your intelligent assistant.">
+  <title>CALYX AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon">C</div>
+      <div>
+        <h2>CALYX <span>AI</span></h2>
+        <small>Intelligence reimagined</small>
+      </div>
+      <button class="close-sidebar" id="closeSidebar">×</button>
+    </div>
+
+    <button class="new-chat" id="newChat">
+      <span>＋</span> New conversation
+    </button>
+
+    <div class="side-label">YOUR WORKSPACE</div>
+
+    <button class="side-link active">
+      <span>◈</span> AI Assistant
+    </button>
+
+    <button class="side-link" id="clearHistory">
+      <span>⌫</span> Clear history
+    </button>
+
+    <div class="sidebar-bottom">
+      <div class="profile">
+        <div class="avatar">C</div>
+        <div>
+          <strong>CALYX AI</strong>
+          <small>Personal assistant</small>
+        </div>
+        <span class="online-dot"></span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <div class="model">
+        <span class="model-dot"></span>
+        CALYX Intelligence
+        <span class="model-version">1.0</span>
+      </div>
+      <button class="top-new" id="topNew">＋ New chat</button>
+    </header>
+
+    <section class="chat-area" id="chatArea">
+
+      <div class="welcome" id="welcome">
+
+        <div class="orb">
+          <div class="orb-inner">C</div>
+        </div>
+
+        <div class="eyebrow">
+          <span class="pulse"></span>
+          YOUR AI ASSISTANT IS READY
+        </div>
+
+        <h1>Think bigger.<br><span>Create with CALYX.</span></h1>
+
+        <p class="welcome-text">
+          Your ideas deserve intelligent answers.
+          What would you like to explore today?
+        </p>
+
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Help me learn programming from scratch.">
+            <span>⌘</span>
+            <strong>Learn coding</strong>
+            <small>Start your programming journey</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Give me five creative business ideas.">
+            <span>✧</span>
+            <strong>Explore ideas</strong>
+            <small>Discover something new</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Explain artificial intelligence in simple terms.">
+            <span>◈</span>
+            <strong>Understand AI</strong>
+            <small>Learn how technology works</small>
+          </button>
+
+          <button class="suggestion" data-prompt="Write a creative short story for me.">
+            <span>✎</span>
+            <strong>Get creative</strong>
+            <small>Turn imagination into words</small>
+          </button>
+        </div>
+
+      </div>
+
+      <div class="messages" id="messages"></div>
+
+      <div class="typing hidden" id="typing">
+        <div class="typing-avatar">C</div>
+        <div class="typing-dots">
+          <i></i><i></i><i></i>
+        </div>
+        <span>CALYX is thinking</span>
+      </div>
+
+    </section>
+
+    <footer class="composer-area">
+
+      <form class="composer" id="chatForm">
+
+        <textarea
+          id="messageInput"
+          placeholder="Message CALYX..."
+          rows="1"
+          maxlength="4000"
+          required
+        ></textarea>
+
+        <div class="composer-bottom">
+          <div class="composer-hint">
+            <span class="sparkle">✧</span>
+            CALYX AI can make mistakes. Verify important information.
+          </div>
+
+          <button class="send-btn" id="sendBtn" type="submit">
+            ↑
+          </button>
+        </div>
+
+      </form>
+
+      <div class="footer-note">
+        POWERED BY OPENAI · CREATED WITH CALYX
+      </div>
+
+    </footer>
+
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+            </html>
+            
